@@ -1,0 +1,7 @@
+<ul>
+    {% for id, film in films.items() %}
+        <li>
+            <a href="{{ url_for('movie', id=id) }}">{{ film.title }}</a>
+        </li>
+    {% endfor %}
+</ul>

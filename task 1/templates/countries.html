@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Цікаві напрямки для подорожей:</h1>
+<ul>
+    {% for c in country %}
+        <li>{{ c }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
